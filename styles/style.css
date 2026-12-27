@@ -16,7 +16,9 @@ html {
   align-items: center;
   margin: auto;
   color: #fff;
-  font-family: 'Fira Sans Condensed', sans-serif;
+  font-family:
+    Fira Sans Condensed,
+    sans-serif;
   font-size: 18px;
   background-color: #1b1919;
 }
@@ -41,16 +43,17 @@ ol {
 }
 
 /* Кастомный скроллбар */
+
 .custom-scrollbar::-webkit-scrollbar {
   width: 4px;
 }
 
 .custom-scrollbar::-webkit-scrollbar-track {
-  background: rgb(217 217 217 / 10%);
+  background: rgb(217 217 217 / 0.1);
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {
-  background-color: #D9D9D9;
+  background-color: #d9d9d9;
 }
 
 .content {
@@ -75,12 +78,12 @@ ol {
 }
 
 .search-form__fieldset-title {
-  font-family: 'Fira Sans Condensed';
+  font-family: Fira Sans Condensed;
   font-style: normal;
   font-weight: 400;
   font-size: 18px;
   line-height: 22px;
-  color: #FFFFFF;
+  color: #fff;
 }
 
 .search-form__label {
@@ -96,13 +99,13 @@ ol {
 }
 
 .search-form__textfield {
-  font-family: 'Fira Sans Condensed';
+  font-family: Fira Sans Condensed;
   font-style: normal;
   font-weight: 400;
   font-size: 18px;
   line-height: 22px;
   color: #fff;
-  border: 1px solid #FFFFFF;
+  border: 1px solid #fff;
   border-left: 0;
   border-right: 0;
   background-color: transparent;
@@ -145,13 +148,13 @@ ol {
 
 .button {
   border: 1px solid #fff;
-  font-family: 'Fira Sans Condensed';
+  font-family: Fira Sans Condensed;
   font-style: normal;
   font-weight: 700;
   font-size: 18px;
   line-height: 22px;
   text-align: center;
-  color: #FFFFFF;
+  color: #fff;
   background-color: transparent;
   cursor: pointer;
 }
@@ -190,6 +193,7 @@ ol {
   flex-direction: column;
   gap: 30px;
   padding: 0 3px 1px;
+  position: relative;
 }
 
 .content__list {
@@ -208,13 +212,13 @@ ol {
 }
 
 .title {
-  font-family: 'Oswald';
+  font-family: Oswald;
   font-style: normal;
   font-weight: 700;
   font-size: 75px;
   line-height: 94%;
   text-transform: uppercase;
-  color: #FFFFFF;
+  color: #fff;
 }
 
 .content__accent {
@@ -228,7 +232,7 @@ ol {
 .content__card-link {
   display: block;
   text-decoration: none;
-  color: #FFFFFF;
+  color: #fff;
   overflow: hidden;
   cursor: pointer;
 }
@@ -263,7 +267,7 @@ ol {
 }
 
 .content__video-card-title {
-  font-family: 'Oswald';
+  font-family: Oswald;
   font-style: normal;
   font-weight: 700;
   font-size: 30px;
@@ -277,12 +281,12 @@ ol {
 
 .content__video-card-description {
   text-transform: none;
-  font-family: 'Fira Sans Condensed';
+  font-family: Fira Sans Condensed;
   font-style: normal;
   font-weight: 400;
   font-size: 18px;
   line-height: 16px;
-  color: #FFFFFF;
+  color: #fff;
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 4;
@@ -303,6 +307,7 @@ ol {
   width: 711px;
   height: 386px;
   margin-bottom: 16px;
+  position: relative;
 }
 
 .result__video {
@@ -324,12 +329,4 @@ ol {
   clip: rect(0 0 0 0);
   clip-path: inset(50%);
   white-space: nowrap;
-}
-
-.result__video-container {
-  position: relative;
-}
-
-.content__list-container {
-  position: relative;
 }

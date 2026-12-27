@@ -1,0 +1,29 @@
+{
+  "name": "ono-tebe-nado-vrstk",
+  "version": "1.0.0",
+  "description": "https://github.com/dmitrvk/ono-tebe-nado-vrstk",
+  "main": "index.js",
+  "scripts": {
+    "check": "prettier --check './**/*.{html,css,js}'",
+    "format": "prettier --write './**/*.{html,css,js}'",
+    "lint": "stylelint '**/*.css'",
+    "lintfix": "stylelint '**/*.css' --fix",
+    "checkAll": "npm run check && npm run lint",
+    "fixAll": "npm run format && npm run lintfix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dmitrvk/ono-tebe-nado-vrstk.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dmitrvk/ono-tebe-nado-vrstk/issues"
+  },
+  "homepage": "https://github.com/dmitrvk/ono-tebe-nado-vrstk#readme",
+  "dependencies": {
+    "@stylistic/stylelint-plugin": "^6.1.0",
+    "prettier": "^3.10.3",
+    "stylelint": "^18.2.0"
+  }
+}
