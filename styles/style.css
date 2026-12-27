@@ -88,6 +88,7 @@ ol {
   align-items: center;
   width: fit-content;
   gap: 5px;
+  cursor: pointer;
 }
 
 .search-form__label:has(:focus-visible) {
@@ -152,6 +153,7 @@ ol {
   text-align: center;
   color: #FFFFFF;
   background-color: transparent;
+  cursor: pointer;
 }
 
 .button:hover {
@@ -228,6 +230,7 @@ ol {
   text-decoration: none;
   color: #FFFFFF;
   overflow: hidden;
+  cursor: pointer;
 }
 
 .content__card-link_current {
