@@ -142,12 +142,52 @@ ol {
   text-decoration: underline;
 }
 
+.button {
+  border: 1px solid #fff;
+  font-family: 'Fira Sans Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  text-align: center;
+  color: #FFFFFF;
+  background-color: transparent;
+}
+
+.button:hover {
+  text-decoration: underline;
+}
+
+.button:active {
+  background-color: #545050;
+}
+
+.button:focus {
+  outline: none;
+}
+
+.button:focus-visible {
+  outline: 1px solid #fff;
+}
+
+.search-form__submit-button {
+  width: 194px;
+  height: 34px;
+  align-self: end;
+}
+
+.more-button {
+  width: 100%;
+  min-height: 34px;
+}
+
 .content__list-container {
-  height: 298px;
+  height: 100%;
   overflow-y: scroll;
   display: flex;
   flex-direction: column;
   gap: 30px;
+  padding: 0 3px 1px;
 }
 
 .content__list {
@@ -161,6 +201,7 @@ ol {
   flex-direction: column;
   justify-content: end;
   width: 399px;
+  height: 100%;
   row-gap: 20px;
 }
 
