@@ -325,3 +325,11 @@ ol {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+.result__video-container {
+  position: relative;
+}
+
+.content__list-container {
+  position: relative;
+}
