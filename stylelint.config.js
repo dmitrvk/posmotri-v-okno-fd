@@ -9,8 +9,6 @@ module.exports = {
     'declaration-block-no-duplicate-properties': true,
     'declaration-block-no-shorthand-property-overrides': true,
     'declaration-no-important': true,
-    'font-family-name-quotes': 'always-where-recommended',
-    'font-family-name-quotes': 'always-where-required',
     'function-url-quotes': 'never',
     'import-notation': 'url',
     'length-zero-no-unit': true,
